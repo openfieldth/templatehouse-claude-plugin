@@ -1,8 +1,10 @@
-# TemplateHouse for Claude
+# TemplateHouse (템플릿하우스) for Claude
 
-템플릿하우스 프로젝트, 페이지 및 재사용 블록을 조회하고 검증하거나 수정하는
-Claude용 플러그인입니다. 템플릿하우스 서비스에 온라인으로 연결됩니다. 템플릿하우스 계정과 해당 작업에 필요한 이용
-권한이 있어야 합니다. 각 사용자는 자신의 계정으로 로그인합니다.
+템플릿하우스(템하)는 대화로 홈페이지를 만드는 한국 홈페이지 제작 서비스입니다. Claude에게 원하는 홈페이지를 말하면 템플릿을 고르고, 문구와 사진을 바꾸고, 문의폼과 게시판을 연결해 인터넷에 공개할 수 있습니다. 만든 홈페이지는 템플릿하우스 에디터에서 직접 고칠 수도 있습니다.
+
+TemplateHouse (Temha) is a website builder from Korea. Tell Claude what site you want, and it can start from a template, change text and photos, connect contact forms and boards, and publish the site. You can also edit the result yourself in the TemplateHouse editor.
+
+템플릿하우스 계정과 해당 작업에 필요한 이용 권한이 있어야 합니다. 각 사용자는 자신의 계정으로 로그인합니다. A TemplateHouse account with access to these features is required.
 
 ## 연결하기
 

@@ -1,8 +1,8 @@
 {
   "name": "templatehouse",
   "displayName": "TemplateHouse",
-  "version": "1.1.6",
-  "description": "Build, edit, publish, and delete TemplateHouse (템플릿하우스, 템하) websites through your connected account: projects, pages, blocks, image and video uploads, contact forms, boards, hosting, and custom domains.",
+  "version": "1.1.7",
+  "description": "템플릿하우스(템하)로 대화하며 홈페이지를 만들고 수정하고 공개하세요. Build, edit, publish, and delete TemplateHouse (Temha) websites by chat: projects, pages, blocks, image and video uploads, contact forms, boards, hosting, and custom domains.",
   "icon": "./logo.png",
   "author": {
     "name": "templatehouse",
@@ -11,5 +11,5 @@
   "homepage": "https://temha.io/",
   "repository": "https://github.com/openfieldth/templatehouse-claude-plugin",
   "license": "LicenseRef-TemplateHouse",
-  "keywords": ["templatehouse", "web-development", "mcp"]
+  "keywords": ["templatehouse", "web-development", "mcp", "temha", "템플릿하우스", "템하", "홈페이지 제작", "website-builder"]
 }
