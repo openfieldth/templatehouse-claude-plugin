@@ -38,6 +38,27 @@ claude --plugin-dir ./templatehouse-claude-plugin
 - 공개 디렉터리 심사용 소스는 아래 GitHub 저장소에서 확인할 수 있습니다.
   https://github.com/openfieldth/templatehouse-claude-plugin
 
+## What the server's tools can do (서버 도구가 하는 일)
+
+This plugin connects to the remote TemplateHouse MCP server at https://mcp.temha.io/mcp. Its tools act only on the projects and hosting sites the signed-in user can access.
+
+- **Read:** list and open projects, pages, blocks, settings, templates, media, and deployment or domain status.
+- **Create and change:** create projects, pages, and blocks; copy a template into a page; edit blocks, design tokens (CSS), and page or project settings (including SEO and shared site code); restore a project from the trash.
+- **Delete:** `delete_project` moves a project to the trash, where it is kept for 30 days. `delete_page` and `delete_block` permanently delete a page or a block; treat these deletions as not recoverable.
+- **Send and upload:** `upload_image` and `upload_video` send a file to the user's TemplateHouse project. `get_images` and `get_videos` send search keywords to Unsplash and Pexels.
+- **Publish:** `publish_to_hosting` and `request_hosting_deploy` upload the site to TemplateHouse hosting and make it, or its changes, visible on a public URL.
+- **Hosting, forms, and domains:** `create_hosting` opens or connects a hosting site, `setup_gnuboard` connects a board, `setup_contact_form` sets where visitor inquiries are received, and `connect_domain` connects a custom domain to the site.
+- **Access:** `start_hosting_login` starts the sign-in that lets this connector publish to the user's hosting account. The user completes it in the browser.
+- **Payments:** none of the tools make payments or transfer money.
+
+이 플러그인은 템플릿하우스(템하) 프로젝트·페이지·블록을 조회하고, 만들고, 고치고, **삭제**할 수 있습니다. 이미지·영상을 **올리고**, 사이트를 인터넷에 **공개**하며, 호스팅·게시판·문의폼·도메인을 연결할 수 있습니다. 프로젝트를 삭제하면 휴지통에 30일 동안 보관됩니다. 삭제된 페이지와 블록은 복구할 수 없습니다. 결제하거나 돈을 보내는 기능은 없습니다.
+
+## Example prompts (예시 문장)
+
+1. "내 템플릿하우스 프로젝트 목록을 보여줘." (Show my TemplateHouse projects.)
+2. "치과 홈페이지를 새 프로젝트로 만들어줘." (Create a dental clinic website as a new project.)
+3. "첫 페이지의 제목 문구만 바꾸고, 공개하기 전에 나에게 보여줘." (Change the headline on the first page and show me before publishing.)
+
 ## 정책
 
 - 라이선스: https://temha.io/policy/license

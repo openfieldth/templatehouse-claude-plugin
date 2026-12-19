@@ -42,3 +42,10 @@ host may prefix their names with the plugin or connector namespace.
 Use the available TemplateHouse CSS tools for shared design tokens and the
 image/video search tools for supported media tasks. Keep actions within the
 user's request. Do not invoke destructive tools to test a connection.
+
+## Before changing live content
+
+- Delete a project, page, or block only when the user asks for that deletion.
+  Name what will be deleted and confirm first.
+- Publish, connect a domain, or change where inquiries are received only when
+  the user asks for it. Publishing makes the site visible on a public URL.
