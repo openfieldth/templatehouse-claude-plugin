@@ -1,6 +1,6 @@
 ---
 name: templatehouse
-description: Use when the user wants to browse, create, validate, or edit TemplateHouse projects, pages, web blocks, or shared design tokens through their connected TemplateHouse account.
+description: Use when the user wants to browse, create, validate, or edit TemplateHouse projects, pages, web blocks, or shared design styles through their connected TemplateHouse account.
 ---
 
 # TemplateHouse
@@ -11,10 +11,7 @@ host may prefix their names with the plugin or connector namespace.
 
 ## Connect and inspect
 
-- If the tools are unavailable, explain that the user must open this plugin's
-  Connectors tab and add or connect TemplateHouse, then complete its OAuth sign-in.
-  In Claude Code, use the `/mcp` connection interface instead. Never ask the user
-  to paste passwords or access tokens into chat or package files.
+- If the tools are unavailable, explain that the user must connect TemplateHouse from this plugin's connectors screen and finish signing in. Never ask the user to type a password in chat.
 - If authentication expires, use the host's connection flow and retry the
   requested operation after the user completes sign-in.
 - Resolve project names with `list_projects`, pages with `list_pages`, and blocks
@@ -39,7 +36,7 @@ host may prefix their names with the plugin or connector namespace.
 6. If a save fails, explain the returned error and do not claim the change was
    applied. Read back the block if the result leaves the saved state uncertain.
 
-Use the available TemplateHouse CSS tools for shared design tokens and the
+Use the available TemplateHouse CSS tools for shared design styles and the
 image/video search tools for supported media tasks. Keep actions within the
 user's request. Do not invoke destructive tools to test a connection.
 

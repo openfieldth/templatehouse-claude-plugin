@@ -1,7 +1,7 @@
 {
   "name": "templatehouse",
   "displayName": "TemplateHouse",
-  "version": "1.1.5",
+  "version": "1.1.6",
   "description": "Build, edit, publish, and delete TemplateHouse (템플릿하우스, 템하) websites through your connected account: projects, pages, blocks, image and video uploads, contact forms, boards, hosting, and custom domains.",
   "icon": "./logo.png",
   "author": {
